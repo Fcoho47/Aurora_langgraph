@@ -1,0 +1,25 @@
+Acceso Solarity IA: Aurora
+
+Privacidad, Seguridad y Uso Aceptable del Modelo de IA
+Esta sección establece las reglas y lineamientos para el uso del asistente de IA de Solarity en su fase experimental, incluyendo la privacidad de los datos, la seguridad de la plataforma y las conductas aceptables de los usuarios. Su objetivo es garantizar que las interacciones se realicen de manera responsable, segura y orientada a la mejora del modelo.
+
+1.Uso Aceptable
+
+El asistente de IA de Solarity está destinado exclusivamente para uso interno.
+La información es tratada internamente, pero no suba datos altamente confidenciales.
+No otorgue acceso a personal externo a la organización.
+No se recomienda usar el asistente IA de Solarity para fines personales.
+No ingrese información confidencial, contraseñas o datos personales de terceros.
+No intente manipular, alterar o “romper” el modelo deliberadamente.
+No use lenguaje ofensivo, inapropiado o que viole políticas internas de la empresa.
+No se garantiza exactitud ni responsabilidad sobre la información entregada.
+
+El incumplimiento de esta política puede resultar en la revocación del acceso al asistente.
+
+2.Privacidad y Monitoreo
+
+El equipo de Tecnología se reserva el derecho de monitorear, auditar y revisar las interacciones con el asistente de IA de Solarity con fines exclusivamente orientados a mejorar su funcionamiento, optimizar la velocidad, comprender en mayor profundidad su accionamiento y garantizar la estabilidad y seguridad de la plataforma.
+
+Este proceso de monitoreo se realiza de manera global y técnica, sin buscar en ningún caso evaluar ni fiscalizar el uso individual de cada usuario, sino únicamente para fines de mejora y fortalecimiento del sistema. 
+
+¿Está usted de acuerdo con esto?

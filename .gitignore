@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Entornos locales
+.env
+.env.*
+!.env.example
+env/
+
+# Archivos generados/no deseados
+.langgraph_api/
+cache/
+oldFiles/
+*.log
+*.jsonl
+*.pckl
+*.pickle
+*.ipynb
+logs/
+testing.sh
+
+# Credenciales temporales
+credentials.json
+token.json
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Otros residuos
+files/*.Zone.Identifier
+files/*.csv
+files/*.sql
+files/*.json
+!files/README.md

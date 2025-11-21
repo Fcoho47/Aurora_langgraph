@@ -1,0 +1,111 @@
+Información accesible en la base de datos de Solarity
+====================================================
+
+Generación de energía
+------------------------
+- Generación real diaria por planta.
+- Generación teórica basada en radiación.
+- Generación presupuestada según proyecciones.
+- Comparación entre generación real, teórica y presupuestada.
+- Factores de planta normalizados (rendimiento relativo a la potencia instalada).
+
+Pérdidas energéticas
+------------------------
+- Pérdidas por indisponibilidad de planta (AOP).
+- Pérdidas por soiling (suciedad en paneles).
+- Pérdidas por clipping / curtailment.
+- Pérdidas indeterminadas no clasificadas.
+- Pérdidas por recurso solar (radiación).
+- Energía teórica esperada vs. energía realmente generada.
+
+Actividades operativas y mantenimiento
+------------------------------------------
+- Historial de actividades realizadas en cada planta.
+- Estado de cada actividad (programada, en ejecución, finalizada).
+- Fechas de inicio y término.
+- Observaciones y otras actividades asociadas.
+
+Limpiezas reportadas
+------------------------
+- Registro de limpiezas efectuadas en paneles.
+- Tipo de limpieza realizada.
+- Fechas de inicio y fin.
+- Observaciones relacionadas a cada limpieza.
+
+Características técnicas de las plantas
+-------------------------------------------
+- Potencia instalada de cada planta.
+- Tipo de planta (cliente, sociedad, etapa de proyecto).
+- Ubicación (dirección, latitud, longitud, comuna).
+- Fechas clave: inicio de generación, activación, recepción, facturación, fin de contrato.
+- Información contractual: duración, CAPEX, costos O&M, TIR.
+- Cliente asociado (nombre, número interno, distribuidora).
+
+Inventario y estado de equipos
+----------------------------------
+- Lista de equipos instalados por planta.
+- Marca, modelo, número de serie y firmware.
+- Estado operativo (activo/inactivo, alertas, fallas de comunicación o generación).
+- Ubicación y orientación de cada equipo.
+- Relación jerárquica entre equipos (padre-hijo).
+
+Reportes consolidados
+-------------------------
+- Consolidación de datos de generación y pérdidas por planta.
+- Información de clientes y proyectos vinculados a las plantas.
+- Indicadores clave de desempeño (KPI energéticos y financieros).
+- Datos preparados para reportes y visualización en herramientas como Grafana.
+
+Información de clientes
+---------------------------
+- Datos básicos: nombre, razón social, RUT, código interno.
+- Segmento asignado (ej: Industria, Agrícola, etc.).
+- Giro comercial principal.
+- Fechas de creación, actualización y eliminación.
+
+Inventario y estado de equipos
+----------------------------------
+- Equipos instalados en cada planta.
+- Identificadores: API, número de serie, modelo, marca.
+- Estado del equipo: generación, comunicación, alertas, activo/inactivo.
+- Datos técnicos: firmware, orientación, ubicación, acceso remoto.
+- Fecha de instalación y factor de calibración de potencia teórica.
+- Relación jerárquica entre equipos (padre-hijo).
+
+Plantas solares
+-------------------
+- Información administrativa y técnica de cada planta:
+  - Cliente asociado y proyecto vinculado.
+  - Identificadores externos e internos.
+  - API y etapa/sub-etapa de proyecto (instalación, operación, cierre).
+  - Nombre y potencia instalada (Wp).
+  - Tipo de planta, tipo de cliente, sociedad y centro de costo.
+  - Dirección, latitud y longitud.
+- Información contractual y financiera:
+  - Duración de contrato, fechas de activación y fin de contrato.
+  - Fechas clave: inicio de generación, recepción, facturación, compra por cliente.
+  - CAPEX, costo O&M, TIR inicial y final.
+  - Método de cálculo de tarifa y tipo de facturación.
+
+Generación y consumo energético
+-----------------------------------
+- Energía generada por la planta diariamente.
+- Energía autoconsumida en Wh.
+- Energía inyectada en la red.
+- Energía consumida desde la red de alimentación.
+- Consumo total de la planta.
+- Detección de datos cargados manualmente.
+- Información histórica particionada por años (2016 a 2029).
+
+Vistas analíticas
+---------------------
+- **potencia_teorica_vs_generada**:
+  - Potencia teórica esperada vs. potencia real generada.
+- **proyectado_vs_generado**:
+  - Generación proyectada, calculada, incidente (POA) y real.
+- **reporte_operaciones**:
+  - Consolidado con información de planta y cliente.
+  - Incluye potencia, generación proyectada, calculada y real.
+  - Factores de planta normalizados (fpProyectado, fpCalculado, fpGenerado).
+
+

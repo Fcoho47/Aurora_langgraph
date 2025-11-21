@@ -1,0 +1,8 @@
+boto3==1.40.2
+langchain_aws==0.2.30
+langchain_core==0.3.72
+langgraph==0.6.3
+pydantic==2.11.7
+pymysql==1.1.1
+python-dotenv==1.1.1
+setuptools==59.6.0
